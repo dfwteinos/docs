@@ -12,7 +12,8 @@ codenamed **Kaktus**). It is a **Mintlify** site. Content is written for
 - Framework: Mintlify (`mint` CLI), theme `mint`, brand primary `#9E2DFF`.
 - Hosting: the connected Mintlify project **auto-deploys on every push to `main`**.
   There is no manual build/deploy step.
-- The product code lives next door in `../KaktusProd` (see its own `CLAUDE.md`).
+- The product code lives next door in `../LopeProd` (see its `AGENTS.md` and
+  `docs/platform/`).
   Use it to verify real UI labels and flows — but never leak engineering detail
   (schemas, env vars, file paths) into recruiter-facing pages.
 
@@ -98,12 +99,18 @@ CLI misbehaves.
   editing, preserve a file's existing line endings.
 - A stale `.git/index.lock` has been seen (likely held by Cursor/another tool);
   it can block git commands until removed by the human.
-- `.gitignore` excludes `KaktusProd/` and `Lope_zip/` (brand assets).
+- `.gitignore` excludes adjacent/local product and brand-asset folders.
 
 ## Terminology
 - **Lope** = current product name. **Kaktus** = old internal codename; some older
   pages and the style-guide title still say Kaktus — prefer "Lope" in new copy.
-- Hierarchy users see: **Workspace → Teamspace → Client → Job → Candidate**.
+- Domain relationships: **Workspace** is the tenant; **Teamspaces** organize
+  access; **Clients** represent hiring organizations; **Projects** organize
+  recruiting work; **Jobs** may relate to a client, project, and teamspace;
+  **Candidates** participate in jobs, projects, pipelines, and shortlists.
+- `../LopeProd/docs/platform/domain-model.md` is the canonical internal domain
+  reference. Public pages may simplify it, but must not treat Clients and
+  Projects as interchangeable hierarchy levels.
 - Core features to name correctly: **AI Scout** (search), **AI Notetaker**
   (interview transcription), **Smart Reports**, **Chrome extension**,
   **2-way ATS integrations** (e.g. Bullhorn, Workable).

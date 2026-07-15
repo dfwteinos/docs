@@ -19,6 +19,7 @@ Push commits to the default branch. Our connected Mintlify project picks up chan
 - Keep the audience in mind: recruiters, hiring managers, and collaborators.
 - Use the style rules in `.cursor/rules.md` (plain language, outcomes first, minimal jargon).
 - Reference real UI labels and flows inside Lope so readers can follow along without digging into code.
+- Use `../LopeProd/docs/platform/domain-model.md` as the internal source of truth for product terminology and relationships.
 
 ## Need help?
 
